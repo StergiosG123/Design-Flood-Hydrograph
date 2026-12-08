@@ -1,4 +1,5 @@
 Design Flood Hydrograph (SCS-CN, SCS UH 484) - International
+
 Copyright (c) 2026 Stergios Galanos. All rights reserved.
 
 1. Permission is granted, free of charge, to use this software for studies,
@@ -8,7 +9,7 @@ Copyright (c) 2026 Stergios Galanos. All rights reserved.
 3. Any study, report or publication that uses results of this software shall
    cite it as:
    Galanos, S. (2026). Design Flood Hydrograph (SCS-CN, SCS UH 484) -
-   International, version 2.0. Python Toolbox for ArcGIS Pro. [DOI]
+   International, version 2.0.
 4. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. The user is
    responsible for checking the input data and the results and their compliance
    with the applicable specifications. The author shall not be liable for any
@@ -24,7 +25,7 @@ Copyright (c) 2026 Στέργιος Γαλανός. Με την επιφύλαξ
 3. Σε κάθε μελέτη, έκθεση ή δημοσίευση που χρησιμοποιεί αποτελέσματα του
    λογισμικού γίνεται αναφορά ως εξής:
    Γαλανός, Σ. (2026). Design Flood Hydrograph (SCS-CN, SCS UH 484) -
-   International, έκδοση 2.0. Python Toolbox για ArcGIS Pro. [DOI]
+   International, έκδοση 2.0.
 4. Το λογισμικό παρέχεται «ως έχει», χωρίς καμία εγγύηση. Ο χρήστης είναι
    υπεύθυνος για τον έλεγχο των δεδομένων εισόδου και των αποτελεσμάτων και για
    τη συμφωνία τους με τις ισχύουσες προδιαγραφές. Ο δημιουργός δεν φέρει ευθύνη
