@@ -1,9 +1,9 @@
 # Design Flood Hydrograph (SCS-CN, SCS UH 484) – International
 
-Author: Stergios Galanos 
-Version: 2.0 
-Date: 2026  
-License: [LICENSE](LICENSE)  
+**Author:** Stergios Galanos<br>
+**Version:** 2.0<br>
+**Date:** 2026<br>
+**License:** [LICENSE](LICENSE)
 
 ## About
 
