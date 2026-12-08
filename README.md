@@ -48,7 +48,7 @@ CSV tables (scenario summary, hydrographs, rainfall, unit hydrograph, IDF check,
 
 ## Citation
 
-Stergios Galanos (2026). *Design Flood Hydrograph (SCS-CN, SCS UH 484) – International*, version 2.0.
+Galanos, S. (2026). SCS Flood Hydrograph International v2.
 
 ---
 
