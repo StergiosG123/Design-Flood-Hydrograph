@@ -4,7 +4,6 @@
 
 Author: Stergios Galanos · Version 2.0 · 2026  
 License: see [LICENSE](LICENSE)  
-DOI: [DOI]
 
 ## About
 
@@ -51,7 +50,7 @@ CSV tables (scenario summary, hydrographs, rainfall, unit hydrograph, IDF check,
 
 ## Citation
 
-Stergios [Surname] (2026). *Design Flood Hydrograph (SCS-CN, SCS UH 484) – International*, version 2.0. Python Toolbox for ArcGIS Pro. [DOI]
+Stergios Galanos (2026). *Design Flood Hydrograph (SCS-CN, SCS UH 484) – International*, version 2.0.
 
 ---
 
@@ -95,4 +94,4 @@ Stergios [Surname] (2026). *Design Flood Hydrograph (SCS-CN, SCS UH 484) – Int
 
 ### Αναφορά
 
-Στέργιος Γαλανός (2026). *Design Flood Hydrograph (SCS-CN, SCS UH 484) – International*, έκδοση 2.0. [DOI]
+Στέργιος Γαλανός (2026). *Design Flood Hydrograph (SCS-CN, SCS UH 484) – International*, έκδοση 2.0.
